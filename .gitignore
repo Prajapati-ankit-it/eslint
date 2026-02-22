@@ -17,7 +17,6 @@ jsdoc/
 .eslintcache
 .cache
 /packages/**/node_modules
-/.vscode
 *.code-workspace
 .sublimelinterrc
 .eslint-release-info.json
@@ -35,3 +34,4 @@ _site
 /docs/src/assets/css
 
 .cursor
+config.bat

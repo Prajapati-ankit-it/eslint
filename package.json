@@ -48,11 +48,11 @@
     }
   },
   "scripts": {
-    "build:docs:update-links": "node tools/fetch-docs-links.js",
-    "build:site": "node Makefile.js gensite",
-    "build:webpack": "node Makefile.js webpack",
-    "build:readme": "node tools/update-readme.js",
-    "build:rules-index": "node Makefile.js generateRuleIndexPage",
+    "build:docs:update-links": "node init && node tools/fetch-docs-links.js",
+    "build:site": "node init && node Makefile.js gensite",
+    "build:webpack": "node init && node Makefile.js webpack",
+    "build:readme": "node init && node tools/update-readme.js",
+    "build:rules-index": "node init && node Makefile.js generateRuleIndexPage",
     "lint": "trunk check --no-fix --ignore=docs/**/*.js -a --filter=eslint && trunk check --no-fix --ignore=docs/**/*.js",
     "lint:docs:js": "trunk check --no-fix --ignore=** --ignore=!docs/**/*.js -a --filter=eslint && trunk check --no-fix --ignore=** --ignore=!docs/**/*.js",
     "lint:docs:rule-examples": "node Makefile.js checkRuleExamples",
